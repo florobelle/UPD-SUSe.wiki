@@ -2,7 +2,7 @@ Welcome to the UPD-SUSe wiki!
 
 # Naming Conventions
 
-## Branch Naming Convention for naming branches.
+### Branch Naming Convention for naming branches.
 
 Format: `<category>/<description-kebab-case>`
 
@@ -15,7 +15,7 @@ Categories:
 
 Example: `feature/add-student-status-icon`
 
-## Follow Conventional Commits for naming commits.
+### Follow Conventional Commits for naming commits.
 
 Format: `<type>(<optional scope>): <description>`
 Types:
@@ -34,7 +34,7 @@ Types:
 Examples:
 `chore: init` or `feat(admin): add admin status icon`
 
-## Folow PR Naming Guide for naming and creating PRs.
+### Folow PR Naming Guide for naming and creating PRs.
 
 Format: `<Keyword>[Feature Name]`
 
