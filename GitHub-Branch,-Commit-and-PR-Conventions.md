@@ -47,3 +47,5 @@ Format: `<Keyword>[Feature Name]`
 7. `Document`: A change to documentation only
 8. `Localize`: String and localization only related changes
 9. `Revert`: Reverting a previous commit
+
+Relevant Sites: [GitHub Markdown](https://gist.github.com/nikhilnayyar002/7a35e653d3d590e317c829243e73b110)
