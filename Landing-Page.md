@@ -2,4 +2,10 @@
 
 ---
 
-Thank you Arian Rey for designing the landing page for SUSê. The landing page leads to the login page for the Engineering Library 1 and 2.
+The landing page leads to the login page for the Engineering Library 1 and 2.
+
+Thank you, Arian Rey for designing the landing page for SUSê. 
+
+---
+### Developers:
+- Arian Rey
