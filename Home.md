@@ -12,4 +12,4 @@ With special thanks to:
 - Arian Rey
 
 For:
-- University of the Philippines College of Engineering Libraries
+- The University of the Philippines College of Engineering Libraries
