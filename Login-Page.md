@@ -15,10 +15,14 @@ The user login page allows users (non-admin users) to be authenticated and acces
 If a user has a UP ID, they can tap their ID on an RFID reader to login (shown in Figure 1 and 2). If they are registered, they are redirected to the user dashboard. Else, they are redirected to the registration page.
 
 ## UP Mail Login
-If a user does not have a UP ID, they can use their UP Mail to login (shown in Figure 3). If they are registered, they are redirected to the user dashboard. Else, they are redirected to the registration page.
+If a user does not have a UP ID, they can use their UP Mail to login (shown in Figure 3). If they are registered, they are redirected to the OTP verification page (Figure 4) before redirecting to the user dashboard. Else, they are redirected to the registration page.
 
 ![image](https://github.com/user-attachments/assets/f35fd226-01d0-491e-8698-5f3482b9e32c)
 <p align="center">Figure 3: EnggLib2 User UP Mail Login<p>
+
+![image](https://github.com/user-attachments/assets/57e0adce-ba95-4516-bf5e-4ef66ec53904)
+<p align="center">Figure 4: EnggLib2 User UP Mail Login<p>
+
 
 ---
 
