@@ -21,7 +21,7 @@ If a user does not have a UP ID, they can use their UP Mail to login (shown in F
 <p align="center">Figure 3: EnggLib2 User UP Mail Login<p>
 
 ![image](https://github.com/user-attachments/assets/57e0adce-ba95-4516-bf5e-4ef66ec53904)
-<p align="center">Figure 4: EnggLib2 User UP Mail Login<p>
+<p align="center">Figure 4: EnggLib2 OTP Verification<p>
 
 
 ---
