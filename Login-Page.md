@@ -32,7 +32,7 @@ If a user does not have a UP ID, they can use their UP Mail to login (shown in F
 The user login page allows library admin to be authenticated and access the admin dashboard where they can monitor student, service, usage log and admin records (shown in Figure 4). Admins can only login using their UP ID. If they are not yet registered, they will be redirected to a registration page for admins.
 
 ![image](https://github.com/user-attachments/assets/a003024c-e5e3-4e79-a83c-033eab314d38)
-<p align="center">Figure 4: EnggLib2 Admin UP ID Login<p>
+<p align="center">Figure 5: EnggLib2 Admin UP ID Login<p>
 
 ---
 
