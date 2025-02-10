@@ -1,4 +1,6 @@
-The landing page contains the buttons to redirect the user to different available libraries and sections. The available libraries as of this time are EnggLib 1 Circulation and EnggLib 2 Circulation.
+The landing page contains the buttons to redirect the user to different available libraries and sections. The available libraries as of this time are:
+1. EnggLib 1 Circulation
+2. EnggLib 2 Circulation
 
 Thank you so much, Arian Rey, for designing the landing page for SUSê. <3
 
